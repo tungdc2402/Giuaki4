@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "911554576362",
+    "project_id": "giuaki44",
+    "storage_bucket": "giuaki44.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:911554576362:android:3de923d3ada816231dfc93",
+        "android_client_info": {
+          "package_name": "com.example.giuaki4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2rG_8REUthCoUXhOGixaeZVxiyhRHxfo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

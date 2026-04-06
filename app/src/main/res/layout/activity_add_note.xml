@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView android:id="@+id/tvHead" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Thêm Ghi Chú" android:textSize="22sp" android:textStyle="bold" android:layout_marginBottom="20dp"/>
+    <EditText android:id="@+id/edTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Tiêu đề"/>
+    <EditText android:id="@+id/edDesc" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Mô tả" android:minLines="3" android:gravity="top"/>
+
+    <Button android:id="@+id/btnPick" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Chọn Hình Ảnh" android:layout_marginTop="10dp"/>
+    <ImageView android:id="@+id/ivPre" android:layout_width="match_parent" android:layout_height="150dp" android:layout_marginTop="10dp" android:visibility="gone" android:scaleType="centerCrop"/>
+
+    <Button android:id="@+id/btnSave" android:layout_width="match_parent" android:layout_height="55dp" android:text="LƯU DỮ LIỆU" android:layout_marginTop="30dp" android:backgroundTint="#FF9800"/>
+</LinearLayout>
