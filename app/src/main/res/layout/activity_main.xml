@@ -10,7 +10,7 @@
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
         android:background="#FF9800"
-        app:title="Ghi Chú Admin"
+        app:title="Ghi Chú"
         app:titleTextColor="#FFFFFF"
         app:layout_constraintTop_toTopOf="parent" />
     <ImageButton

@@ -30,25 +30,21 @@ class NoteAdapter(
     override fun onBindViewHolder(holder: ViewHolder, position: Int) {
         val note = notes[position]
         holder.title.text = note.title
-        holder.desc.text = note.description
+        holder.desc.text = note.decription // Sử dụng decription
 
-        // HIỂN THỊ ẢNH (Giải mã chuỗi Base64 lưu trong Firestore)
-        if (note.fileUrl.isNotEmpty()) {
+        // Giải mã và hiển thị ảnh từ chuỗi 'file'
+        if (note.file.isNotEmpty()) {
             holder.img.visibility = View.VISIBLE
             try {
-                // Giải mã văn bản thành hình ảnh
-                val imageBytes = Base64.decode(note.fileUrl, Base64.DEFAULT)
-                val decodedImage = BitmapFactory.decodeByteArray(imageBytes, 0, imageBytes.size)
-                holder.img.setImageBitmap(decodedImage)
-            } catch (e: Exception) {
-                holder.img.visibility = View.GONE
-            }
+                val bytes = Base64.decode(note.file, Base64.DEFAULT)
+                val bitmap = BitmapFactory.decodeByteArray(bytes, 0, bytes.size)
+                holder.img.setImageBitmap(bitmap)
+            } catch (e: Exception) { holder.img.visibility = View.GONE }
         } else {
             holder.img.visibility = View.GONE
         }
 
-        // HIỆN NÚT CHO TẤT CẢ GHI CHÚ TRONG DANH SÁCH
-        // (Vì MainActivity đã lọc sẵn: User chỉ thấy của mình, Admin thấy hết)
+        // Luôn hiện nút vì danh sách đã được lọc theo quyền ở MainActivity
         holder.adminPanel.visibility = View.VISIBLE
 
         holder.btnDel.setOnClickListener { onDelete(note.id) }

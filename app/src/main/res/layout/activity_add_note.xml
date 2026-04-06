@@ -3,14 +3,17 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="20dp">
+    android:padding="20dp"
+    android:background="#FFFFFF">
 
     <TextView android:id="@+id/tvHead" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Thêm Ghi Chú" android:textSize="22sp" android:textStyle="bold" android:layout_marginBottom="20dp"/>
     <EditText android:id="@+id/edTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Tiêu đề"/>
-    <EditText android:id="@+id/edDesc" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Mô tả" android:minLines="3" android:gravity="top"/>
+    <EditText android:id="@+id/edDesc" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Mô tả" android:minLines="3" android:layout_marginTop="10dp"/>
 
-    <Button android:id="@+id/btnPick" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Chọn Hình Ảnh" android:layout_marginTop="10dp"/>
-    <ImageView android:id="@+id/ivPre" android:layout_width="match_parent" android:layout_height="150dp" android:layout_marginTop="10dp" android:visibility="gone" android:scaleType="centerCrop"/>
+    <Button android:id="@+id/btnPick" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CHỌN HÌNH ẢNH" android:layout_marginTop="15dp" android:backgroundTint="#2196F3"/>
+    <ImageView android:id="@+id/ivPre" android:layout_width="match_parent" android:layout_height="180dp" android:layout_marginTop="10dp" android:visibility="gone" android:scaleType="centerCrop" android:background="#EEEEEE"/>
 
-    <Button android:id="@+id/btnSave" android:layout_width="match_parent" android:layout_height="55dp" android:text="LƯU DỮ LIỆU" android:layout_marginTop="30dp" android:backgroundTint="#FF9800"/>
+    <Button android:id="@+id/btnRemoveImage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GỠ HÌNH ẢNH" android:visibility="gone" android:layout_gravity="center_horizontal" android:backgroundTint="#F44336" style="@style/Widget.MaterialComponents.Button.TextButton"/>
+
+    <Button android:id="@+id/btnSave" android:layout_width="match_parent" android:layout_height="55dp" android:text="LƯU GHI CHÚ" android:layout_marginTop="30dp" android:backgroundTint="#FF9800" android:textColor="#FFFFFF" android:textStyle="bold"/>
 </LinearLayout>
